@@ -4,16 +4,26 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Dieselchase</title>
+    <meta name="theme-color" content="#2a2b2d" />
     <style>
-      html, body { height: 100%; margin: 0; background: #000; }
-      body { display: flex; align-items: center; justify-content: center; }
-      img { display: block; width: min(80vw, 900px); max-height: 80vh; object-fit: contain; }
-      /* Náhradní text, dokud v site/ není logo.png */
-      .fallback { color: #fff; font: 800 clamp(40px, 10vw, 120px)/1 system-ui, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: flex; align-items: center; justify-content: center;
+        background-color: #2a2b2d;
+        /* Tmavě šedý beton: jemná zrnitost + skvrny (concrete.jpg) a ztmavené okraje */
+        background-image:
+          radial-gradient(ellipse at center, rgba(0,0,0,0) 40%, rgba(0,0,0,0.55) 100%),
+          url("concrete.jpg");
+        background-size: cover, 768px 768px;
+      }
+      picture, img { display: block; }
+      img { width: min(90vw, 1100px); height: auto; max-height: 85vh; object-fit: contain; }
     </style>
   </head>
   <body>
-    <img src="logo.png" alt="Dieselchase"
-         onerror="this.outerHTML='&lt;div class=&quot;fallback&quot;&gt;Dieselchase&lt;/div&gt;'" />
+    <picture>
+      <source srcset="logo.webp" type="image/webp" />
+      <img src="logo.png" alt="Dieselchase" width="1800" height="704" />
+    </picture>
   </body>
 </html>
