@@ -1,6 +1,6 @@
 # dieselchaseweb
 
-Homepage **dieselchase.com**. Černá stránka s velkým logem uprostřed. Logo je `site/logo.png` (PNG, ideálně s průhledným pozadím); dokud chybí, zobrazí se nápis Dieselchase.
+Homepage **dieselchase.com**. Tmavě šedá betonová stránka (`site/concrete.jpg`) s velkým logem uprostřed (`site/logo.webp`, záložně `site/logo.png`, vytaženo z PDF logo polepky, 2. logo na 1. straně).
 Hra je v samostatném repozitáři [jirinovomedia/dieselchase](https://github.com/jirinovomedia/dieselchase)
 a běží na game.dieselchase.com.
 
